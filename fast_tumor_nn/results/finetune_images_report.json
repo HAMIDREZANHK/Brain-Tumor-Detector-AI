@@ -1,0 +1,121 @@
+{
+  "total_minutes": 12.1,
+  "before": {
+    "orig_val_pos_dice_pct": 80.09,
+    "orig_val_neg_spec_pct": 95.36,
+    "orig_val_cls_acc_pct": 94.32,
+    "images_test_cls_acc_pct": 68.27,
+    "images_test_notumor_mask_spec_pct": 32.03,
+    "images_test_notumor_cls_acc_pct": 19.92,
+    "images_test_tumor_mask_recall_pct": 94.19,
+    "composite_score": 62.72
+  },
+  "after_best": {
+    "orig_val_pos_dice_pct": 78.74,
+    "orig_val_neg_spec_pct": 96.45,
+    "orig_val_cls_acc_pct": 94.44,
+    "images_test_cls_acc_pct": 96.11,
+    "images_test_notumor_mask_spec_pct": 100.0,
+    "images_test_notumor_cls_acc_pct": 99.18,
+    "images_test_tumor_mask_recall_pct": 96.0,
+    "composite_score": 89.46
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.5209,
+      "orig_val_pos_dice_pct": 77.02,
+      "orig_val_neg_spec_pct": 96.72,
+      "orig_val_cls_acc_pct": 94.32,
+      "images_test_cls_acc_pct": 91.14,
+      "images_test_notumor_mask_spec_pct": 98.15,
+      "images_test_notumor_cls_acc_pct": 96.3,
+      "images_test_tumor_mask_recall_pct": 92.63,
+      "composite_score": 86.89
+    },
+    {
+      "epoch": 2,
+      "loss": 0.4384,
+      "orig_val_pos_dice_pct": 78.07,
+      "orig_val_neg_spec_pct": 96.17,
+      "orig_val_cls_acc_pct": 94.32,
+      "images_test_cls_acc_pct": 93.54,
+      "images_test_notumor_mask_spec_pct": 98.97,
+      "images_test_notumor_cls_acc_pct": 97.54,
+      "images_test_tumor_mask_recall_pct": 93.72,
+      "composite_score": 88.21
+    },
+    {
+      "epoch": 3,
+      "loss": 0.4223,
+      "orig_val_pos_dice_pct": 78.36,
+      "orig_val_neg_spec_pct": 95.9,
+      "orig_val_cls_acc_pct": 94.32,
+      "images_test_cls_acc_pct": 94.53,
+      "images_test_notumor_mask_spec_pct": 99.18,
+      "images_test_notumor_cls_acc_pct": 98.77,
+      "images_test_tumor_mask_recall_pct": 95.74,
+      "composite_score": 88.65
+    },
+    {
+      "epoch": 4,
+      "loss": 0.4026,
+      "orig_val_pos_dice_pct": 79.06,
+      "orig_val_neg_spec_pct": 96.17,
+      "orig_val_cls_acc_pct": 94.1,
+      "images_test_cls_acc_pct": 95.4,
+      "images_test_notumor_mask_spec_pct": 99.38,
+      "images_test_notumor_cls_acc_pct": 99.38,
+      "images_test_tumor_mask_recall_pct": 96.21,
+      "composite_score": 89.24
+    },
+    {
+      "epoch": 5,
+      "loss": 0.402,
+      "orig_val_pos_dice_pct": 78.77,
+      "orig_val_neg_spec_pct": 96.17,
+      "orig_val_cls_acc_pct": 94.1,
+      "images_test_cls_acc_pct": 95.11,
+      "images_test_notumor_mask_spec_pct": 99.18,
+      "images_test_notumor_cls_acc_pct": 98.56,
+      "images_test_tumor_mask_recall_pct": 96.37,
+      "composite_score": 88.98
+    },
+    {
+      "epoch": 6,
+      "loss": 0.3794,
+      "orig_val_pos_dice_pct": 78.87,
+      "orig_val_neg_spec_pct": 96.45,
+      "orig_val_cls_acc_pct": 94.89,
+      "images_test_cls_acc_pct": 95.73,
+      "images_test_notumor_mask_spec_pct": 99.38,
+      "images_test_notumor_cls_acc_pct": 98.77,
+      "images_test_tumor_mask_recall_pct": 96.16,
+      "composite_score": 89.24
+    },
+    {
+      "epoch": 7,
+      "loss": 0.3796,
+      "orig_val_pos_dice_pct": 78.98,
+      "orig_val_neg_spec_pct": 96.17,
+      "orig_val_cls_acc_pct": 94.44,
+      "images_test_cls_acc_pct": 95.94,
+      "images_test_notumor_mask_spec_pct": 99.59,
+      "images_test_notumor_cls_acc_pct": 98.97,
+      "images_test_tumor_mask_recall_pct": 95.59,
+      "composite_score": 89.4
+    },
+    {
+      "epoch": 8,
+      "loss": 0.363,
+      "orig_val_pos_dice_pct": 78.74,
+      "orig_val_neg_spec_pct": 96.45,
+      "orig_val_cls_acc_pct": 94.44,
+      "images_test_cls_acc_pct": 96.11,
+      "images_test_notumor_mask_spec_pct": 100.0,
+      "images_test_notumor_cls_acc_pct": 99.18,
+      "images_test_tumor_mask_recall_pct": 96.0,
+      "composite_score": 89.46
+    }
+  ]
+}

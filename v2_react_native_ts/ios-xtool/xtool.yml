@@ -1,0 +1,5 @@
+version: 1
+bundleID: ir.university.braintumordetector.v2
+product: BrainTumorDetectorV2
+resources:
+  - Sources/Resources

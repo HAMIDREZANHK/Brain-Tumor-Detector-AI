@@ -1,0 +1,247 @@
+{
+  "champion_arch": "resnet34_transunet",
+  "champion_name": "ResNet34-TransUNet (Hybrid CNN-ViT)",
+  "yolo_figshare_eval_mode": "yolo26x_512",
+  "models": {
+    "efficientnet_cbam": {
+      "name": "EfficientNet-B0 + CBAM U-Net",
+      "type": "Fast Non-SNN Deep Neural Network",
+      "params": 5799053,
+      "weights_mb": 22.45,
+      "latency_ms": 16.48,
+      "fps": 60.7,
+      "figshare_test": {
+        "n_slices": 542,
+        "mean_dice_pct": 82.32,
+        "median_dice_pct": 89.32,
+        "mean_iou_pct": 73.57,
+        "mean_sens_pct": 85.07,
+        "mean_prec_pct": 83.49,
+        "mean_hd95_px": 16.1,
+        "detection_rate_pct": 97.97,
+        "cls_acc_pct": 97.23,
+        "per_type_dice": {
+          "glioma": 72.91,
+          "meningioma": 91.94,
+          "pituitary": 88.97
+        },
+        "wilcoxon_p_vs_yolo": 1.0712654404432332e-75
+      },
+      "tcga_lgg_test": {
+        "n_patients": 22,
+        "n_pos_slices": 270,
+        "n_neg_slices": 557,
+        "pos_mean_dice_pct": 75.64,
+        "pos_median_dice_pct": 88.92,
+        "pos_mean_iou_pct": 67.93,
+        "pos_mean_sens_pct": 79.81,
+        "pos_mean_prec_pct": 74.35,
+        "pos_mean_hd95_px": 5.56,
+        "neg_specificity_pct": 96.05,
+        "wilcoxon_p_vs_yolo": 0.9944296730055087
+      },
+      "ixi_healthy_spec_pct": 100.0,
+      "combined_unseen_dice_pct": 78.98
+    },
+    "resnet34_transunet": {
+      "name": "ResNet34-TransUNet (Hybrid CNN-ViT)",
+      "type": "Fast Non-SNN Deep Neural Network",
+      "params": 24495107,
+      "weights_mb": 93.63,
+      "latency_ms": 12.07,
+      "fps": 82.9,
+      "figshare_test": {
+        "n_slices": 542,
+        "mean_dice_pct": 81.3,
+        "median_dice_pct": 88.92,
+        "mean_iou_pct": 72.7,
+        "mean_sens_pct": 83.58,
+        "mean_prec_pct": 82.6,
+        "mean_hd95_px": 17.72,
+        "detection_rate_pct": 95.57,
+        "cls_acc_pct": 98.52,
+        "per_type_dice": {
+          "glioma": 70.7,
+          "meningioma": 92.15,
+          "pituitary": 88.76
+        },
+        "wilcoxon_p_vs_yolo": 2.9611975878381726e-73
+      },
+      "tcga_lgg_test": {
+        "n_patients": 22,
+        "n_pos_slices": 270,
+        "n_neg_slices": 557,
+        "pos_mean_dice_pct": 77.03,
+        "pos_median_dice_pct": 89.38,
+        "pos_mean_iou_pct": 68.87,
+        "pos_mean_sens_pct": 82.67,
+        "pos_mean_prec_pct": 74.92,
+        "pos_mean_hd95_px": 6.36,
+        "neg_specificity_pct": 95.33,
+        "wilcoxon_p_vs_yolo": 0.9998552020198777
+      },
+      "ixi_healthy_spec_pct": 100.0,
+      "combined_unseen_dice_pct": 79.17
+    },
+    "nnunet_resse": {
+      "name": "nnU-Net-Lite (Res-SE-ASPP U-Net)",
+      "type": "Fast Non-SNN Deep Neural Network",
+      "params": 6758095,
+      "weights_mb": 25.83,
+      "latency_ms": 11.44,
+      "fps": 87.4,
+      "figshare_test": {
+        "n_slices": 542,
+        "mean_dice_pct": 77.41,
+        "median_dice_pct": 87.32,
+        "mean_iou_pct": 67.64,
+        "mean_sens_pct": 83.32,
+        "mean_prec_pct": 77.06,
+        "mean_hd95_px": 24.65,
+        "detection_rate_pct": 96.68,
+        "cls_acc_pct": 91.7,
+        "per_type_dice": {
+          "glioma": 67.14,
+          "meningioma": 87.74,
+          "pituitary": 84.76
+        },
+        "wilcoxon_p_vs_yolo": 3.0619763890016064e-64
+      },
+      "tcga_lgg_test": {
+        "n_patients": 22,
+        "n_pos_slices": 270,
+        "n_neg_slices": 557,
+        "pos_mean_dice_pct": 73.03,
+        "pos_median_dice_pct": 86.73,
+        "pos_mean_iou_pct": 64.41,
+        "pos_mean_sens_pct": 78.25,
+        "pos_mean_prec_pct": 72.42,
+        "pos_mean_hd95_px": 7.38,
+        "neg_specificity_pct": 93.0,
+        "wilcoxon_p_vs_yolo": 0.9999999986204671
+      },
+      "ixi_healthy_spec_pct": 100.0,
+      "combined_unseen_dice_pct": 75.22
+    },
+    "attention_unetpp": {
+      "name": "Attention-UNet++ (Nested Dense)",
+      "type": "Fast Non-SNN Deep Neural Network",
+      "params": 2416301,
+      "weights_mb": 9.3,
+      "latency_ms": 16.73,
+      "fps": 59.8,
+      "figshare_test": {
+        "n_slices": 542,
+        "mean_dice_pct": 75.05,
+        "median_dice_pct": 85.82,
+        "mean_iou_pct": 65.19,
+        "mean_sens_pct": 79.66,
+        "mean_prec_pct": 75.78,
+        "mean_hd95_px": 29.66,
+        "detection_rate_pct": 94.65,
+        "cls_acc_pct": 92.44,
+        "per_type_dice": {
+          "glioma": 64.33,
+          "meningioma": 85.04,
+          "pituitary": 83.2
+        },
+        "wilcoxon_p_vs_yolo": 4.3446785269685817e-57
+      },
+      "tcga_lgg_test": {
+        "n_patients": 22,
+        "n_pos_slices": 270,
+        "n_neg_slices": 557,
+        "pos_mean_dice_pct": 71.94,
+        "pos_median_dice_pct": 84.61,
+        "pos_mean_iou_pct": 62.95,
+        "pos_mean_sens_pct": 74.88,
+        "pos_mean_prec_pct": 73.2,
+        "pos_mean_hd95_px": 7.88,
+        "neg_specificity_pct": 93.36,
+        "wilcoxon_p_vs_yolo": 0.9999999999201532
+      },
+      "ixi_healthy_spec_pct": 100.0,
+      "combined_unseen_dice_pct": 73.5
+    },
+    "hybrid_ensemble": {
+      "name": "Fast Hybrid Ensemble (EffNet + TransUNet)",
+      "type": "Fast Non-SNN Hybrid CNN-Transformer Ensemble",
+      "params": 30294160,
+      "weights_mb": 116.08,
+      "latency_ms": 28.55,
+      "fps": 35.0,
+      "figshare_test": {
+        "n_slices": 542,
+        "mean_dice_pct": 82.58,
+        "median_dice_pct": 89.33,
+        "mean_iou_pct": 74.01,
+        "mean_sens_pct": 84.62,
+        "mean_prec_pct": 84.07,
+        "mean_hd95_px": 15.45,
+        "detection_rate_pct": 97.23,
+        "cls_acc_pct": 98.52,
+        "per_type_dice": {
+          "glioma": 72.98,
+          "meningioma": 92.59,
+          "pituitary": 89.22
+        },
+        "wilcoxon_p_vs_yolo": 2.7353883709489386e-76
+      },
+      "tcga_lgg_test": {
+        "n_patients": 22,
+        "n_pos_slices": 270,
+        "n_neg_slices": 557,
+        "pos_mean_dice_pct": 77.79,
+        "pos_median_dice_pct": 89.87,
+        "pos_mean_iou_pct": 70.03,
+        "pos_mean_sens_pct": 81.98,
+        "pos_mean_prec_pct": 76.97,
+        "pos_mean_hd95_px": 5.4,
+        "neg_specificity_pct": 97.13,
+        "wilcoxon_p_vs_yolo": 0.9360688279139912
+      },
+      "ixi_healthy_spec_pct": 100.0,
+      "combined_unseen_dice_pct": 80.18
+    },
+    "yolo26x_seg": {
+      "name": "Ultralytics YOLO26x-seg",
+      "type": "Dense Instance Segmentation Baseline",
+      "params": 70480895,
+      "weights_mb": 135.11,
+      "latency_ms": 19.55,
+      "fps": 51.1,
+      "figshare_test": {
+        "n_slices": 542,
+        "mean_dice_pct": 37.6,
+        "median_dice_pct": 0.0,
+        "mean_iou_pct": 32.42,
+        "mean_sens_pct": 36.45,
+        "mean_prec_pct": 42.74,
+        "mean_hd95_px": 63.69,
+        "detection_rate_pct": 47.97,
+        "cls_acc_pct": null,
+        "per_type_dice": {
+          "glioma": 29.71,
+          "meningioma": 67.85,
+          "pituitary": 29.73
+        },
+        "wilcoxon_p_vs_yolo": 1.0
+      },
+      "tcga_lgg_test": {
+        "n_patients": 22,
+        "n_pos_slices": 270,
+        "n_neg_slices": 557,
+        "pos_mean_dice_pct": 81.77,
+        "pos_median_dice_pct": 90.68,
+        "pos_mean_iou_pct": 73.46,
+        "pos_mean_sens_pct": 87.84,
+        "pos_mean_prec_pct": 78.34,
+        "pos_mean_hd95_px": 5.7,
+        "neg_specificity_pct": 94.61,
+        "wilcoxon_p_vs_yolo": 1.0
+      },
+      "ixi_healthy_spec_pct": 100.0,
+      "combined_unseen_dice_pct": 59.68
+    }
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "GSE112462_serum_miRNA": {
+    "dataset": "NCBI GEO GSE112462 (Glial Tumor vs Healthy Control Serum miRNA)",
+    "n_samples": 36,
+    "n_positive": 28,
+    "n_negative": 8,
+    "raw_features": 828,
+    "selected_features": 128,
+    "model": "TabResGateNet (Non-SNN Gated Residual MLP)",
+    "params": 116737,
+    "latency_ms": 0.4559,
+    "cv5_accuracy_pct": 94.44,
+    "cv5_roc_auc_pct": 95.98,
+    "cv5_f1_pct": 96.43,
+    "cv5_sensitivity_pct": 96.43,
+    "cv5_specificity_pct": 87.5,
+    "cv5_precision_pct": 96.43,
+    "top_biomarkers": [
+      {
+        "feature": "hsa-miR-6721-5p",
+        "mean_pos": 100.4393,
+        "mean_neg": 54.0325,
+        "delta": 46.4068,
+        "t_stat": 6.638,
+        "p_value": 3.037678482087358e-07
+      },
+      {
+        "feature": "hsa-miR-4443",
+        "mean_pos": 88.8054,
+        "mean_neg": 50.7175,
+        "delta": 38.0879,
+        "t_stat": 5.354,
+        "p_value": 6.539471087307902e-06
+      },
+      {
+        "feature": "hsa-miR-1183",
+        "mean_pos": 34.2004,
+        "mean_neg": 21.4363,
+        "delta": 12.7641,
+        "t_stat": 5.095,
+        "p_value": 1.525343304820126e-05
+      },
+      {
+        "feature": "hsa-miR-19a-3p",
+        "mean_pos": 8.1136,
+        "mean_neg": 23.4038,
+        "delta": -15.2902,
+        "t_stat": -5.97,
+        "p_value": 2.313997902092524e-05
+      },
+      {
+        "feature": "hsa-miR-520f-3p",
+        "mean_pos": 490.3671,
+        "mean_neg": 223.9937,
+        "delta": 266.3734,
+        "t_stat": 4.874,
+        "p_value": 3.4550092095742e-05
+      },
+      {
+        "feature": "hsa-miR-1268b",
+        "mean_pos": 2.9054,
+        "mean_neg": 1.0163,
+        "delta": 1.8891,
+        "t_stat": 4.616,
+        "p_value": 8.480503311147913e-05
+      },
+      {
+        "feature": "hsa-miR-548v",
+        "mean_pos": 16.8196,
+        "mean_neg": 7.9562,
+        "delta": 8.8634,
+        "t_stat": 4.498,
+        "p_value": 9.251345181837678e-05
+      },
+      {
+        "feature": "hsa-miR-518b",
+        "mean_pos": 16.1968,
+        "mean_neg": 8.3825,
+        "delta": 7.8143,
+        "t_stat": 4.424,
+        "p_value": 0.00014187167107593268
+      },
+      {
+        "feature": "hsa-miR-128-3p",
+        "mean_pos": 92.7772,
+        "mean_neg": 57.51,
+        "delta": 35.2672,
+        "t_stat": 4.235,
+        "p_value": 0.00017901060346048325
+      },
+      {
+        "feature": "hsa-miR-1271-5p",
+        "mean_pos": 1.5868,
+        "mean_neg": 1.0163,
+        "delta": 0.5705,
+        "t_stat": 4.154,
+        "p_value": 0.00028156809275969863
+      }
+    ]
+  },
+  "GSE139031_serum_miRNA": {
+    "dataset": "NCBI GEO GSE139031 (Diffuse Glioma / CNS Tumor vs Non-Cancer Serum miRNA)",
+    "n_samples": 580,
+    "n_positive": 266,
+    "n_negative": 314,
+    "raw_features": 2565,
+    "selected_features": 192,
+    "model": "TabResGateNet (Non-SNN Gated Residual MLP)",
+    "params": 124929,
+    "latency_ms": 0.5008,
+    "cv5_accuracy_pct": 97.07,
+    "cv5_roc_auc_pct": 99.62,
+    "cv5_f1_pct": 96.77,
+    "cv5_sensitivity_pct": 95.86,
+    "cv5_specificity_pct": 98.09,
+    "cv5_precision_pct": 97.7,
+    "top_biomarkers": [
+      {
+        "feature": "MIMAT0004686",
+        "mean_pos": 4.1226,
+        "mean_neg": -0.3863,
+        "delta": 4.5089,
+        "t_stat": 20.892,
+        "p_value": 0.0
+      },
+      {
+        "feature": "MIMAT0007399",
+        "mean_pos": 3.4087,
+        "mean_neg": -0.041,
+        "delta": 3.4497,
+        "t_stat": 14.609,
+        "p_value": 0.0
+      },
+      {
+        "feature": "MIMAT0007347",
+        "mean_pos": 12.2951,
+        "mean_neg": 11.1813,
+        "delta": 1.1138,
+        "t_stat": 20.079,
+        "p_value": 0.0
+      },
+      {
+        "feature": "MIMAT0003326",
+        "mean_pos": 12.7259,
+        "mean_neg": 11.2505,
+        "delta": 1.4754,
+        "t_stat": 22.529,
+        "p_value": 0.0
+      },
+      {
+        "feature": "MIMAT0004552",
+        "mean_pos": 1.4356,
+        "mean_neg": 3.8156,
+        "delta": -2.3801,
+        "t_stat": -18.129,
+        "p_value": 0.0
+      },
+      {
+        "feature": "MIMAT0004517",
+        "mean_pos": 6.4162,
+        "mean_neg": 2.0821,
+        "delta": 4.3341,
+        "t_stat": 20.964,
+        "p_value": 0.0
+      },
+      {
+        "feature": "MIMAT0004698",
+        "mean_pos": 1.5651,
+        "mean_neg": -1.1653,
+        "delta": 2.7304,
+        "t_stat": 14.861,
+        "p_value": 0.0
+      },
+      {
+        "feature": "MIMAT0004773",
+        "mean_pos": 0.8369,
+        "mean_neg": -1.2978,
+        "delta": 2.1347,
+        "t_stat": 15.514,
+        "p_value": 0.0
+      },
+      {
+        "feature": "MIMAT0004770",
+        "mean_pos": 5.5039,
+        "mean_neg": 1.2767,
+        "delta": 4.2272,
+        "t_stat": 17.986,
+        "p_value": 0.0
+      },
+      {
+        "feature": "MIMAT0027639",
+        "mean_pos": 5.7924,
+        "mean_neg": 1.7995,
+        "delta": 3.9929,
+        "t_stat": 19.866,
+        "p_value": 0.0
+      }
+    ]
+  },
+  "TCGA_LGG_clinical_multiomics": {
+    "dataset": "TCGA-LGG Clinical & Multi-Omics Statistics (Histologic Grade Prediction)",
+    "n_samples": 109,
+    "n_positive": 58,
+    "n_negative": 51,
+    "raw_features": 12,
+    "selected_features": 12,
+    "model": "TabResGateNet (Non-SNN Gated Residual MLP)",
+    "params": 101889,
+    "latency_ms": 0.4749,
+    "cv5_accuracy_pct": 66.06,
+    "cv5_roc_auc_pct": 71.74,
+    "cv5_f1_pct": 67.26,
+    "cv5_sensitivity_pct": 65.52,
+    "cv5_specificity_pct": 66.67,
+    "cv5_precision_pct": 69.09,
+    "top_biomarkers": [
+      {
+        "feature": "histological_type",
+        "mean_pos": 1.8793,
+        "mean_neg": 2.4118,
+        "delta": -0.5325,
+        "t_stat": -3.446,
+        "p_value": 0.0008131403592415154
+      },
+      {
+        "feature": "OncosignCluster",
+        "mean_pos": 2.069,
+        "mean_neg": 1.7059,
+        "delta": 0.3631,
+        "t_stat": 3.038,
+        "p_value": 0.002995668910443783
+      },
+      {
+        "feature": "MethylationCluster",
+        "mean_pos": 3.9138,
+        "mean_neg": 3.3922,
+        "delta": 0.5216,
+        "t_stat": 2.362,
+        "p_value": 0.020162982866168022
+      },
+      {
+        "feature": "age_at_initial_pathologic",
+        "mean_pos": 47.6552,
+        "mean_neg": 43.7647,
+        "delta": 3.8905,
+        "t_stat": 1.475,
+        "p_value": 0.14312846958637238
+      },
+      {
+        "feature": "RPPACluster",
+        "mean_pos": 2.4483,
+        "mean_neg": 2.1961,
+        "delta": 0.2522,
+        "t_stat": 1.225,
+        "p_value": 0.22344732284545898
+      },
+      {
+        "feature": "miRNACluster",
+        "mean_pos": 1.9655,
+        "mean_neg": 1.8235,
+        "delta": 0.142,
+        "t_stat": 0.955,
+        "p_value": 0.34191906452178955
+      },
+      {
+        "feature": "gender",
+        "mean_pos": 1.5172,
+        "mean_neg": 1.451,
+        "delta": 0.0663,
+        "t_stat": 0.686,
+        "p_value": 0.49428993463516235
+      },
+      {
+        "feature": "laterality",
+        "mean_pos": 2.0517,
+        "mean_neg": 1.9608,
+        "delta": 0.0909,
+        "t_stat": 0.474,
+        "p_value": 0.6363110542297363
+      },
+      {
+        "feature": "CNCluster",
+        "mean_pos": 1.7414,
+        "mean_neg": 1.6863,
+        "delta": 0.0551,
+        "t_stat": 0.329,
+        "p_value": 0.7429763674736023
+      },
+      {
+        "feature": "COCCluster",
+        "mean_pos": 1.7931,
+        "mean_neg": 1.7451,
+        "delta": 0.048,
+        "t_stat": 0.287,
+        "p_value": 0.7750313878059387
+      }
+    ]
+  }
+}

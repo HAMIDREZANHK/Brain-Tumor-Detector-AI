@@ -1,0 +1,49 @@
+{
+  "patient_id": "TCGA_HT_A61A_20000127",
+  "total_axial_slices": 88,
+  "voxel_spacing_mm_zyx": [
+    3.0,
+    0.94,
+    0.94
+  ],
+  "champion_arch": "resnet34_transunet",
+  "champion_name": "ResNet34-TransUNet (Hybrid CNN-ViT)",
+  "our_model_3d": {
+    "dice_3d_pct": 91.46,
+    "iou_3d_pct": 84.27,
+    "gt_volume_cm3": 145.66,
+    "pred_volume_cm3": 141.29,
+    "volume_error_pct": 3.0,
+    "pos_slices_gt": 37,
+    "pos_slices_pred": 35,
+    "centroid_mm_xyz": [
+      146.9,
+      119.3,
+      119.2
+    ],
+    "bbox_dims_mm_xyz": [
+      52.6,
+      77.1,
+      105.0
+    ]
+  },
+  "yolo26x_3d": {
+    "dice_3d_pct": 91.55,
+    "iou_3d_pct": 84.41,
+    "gt_volume_cm3": 145.66,
+    "pred_volume_cm3": 160.9,
+    "volume_error_pct": 10.5,
+    "pos_slices_gt": 37,
+    "pos_slices_pred": 36,
+    "centroid_mm_xyz": [
+      146.4,
+      118.4,
+      119.1
+    ],
+    "bbox_dims_mm_xyz": [
+      54.5,
+      77.1,
+      108.0
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "تشخیص تومور مغزی",
+    "slug": "brain-tumor-detector-v2",
+    "version": "2.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "extra": {
+      "supportsRTL": true,
+      "forcesRTL": true
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ir.university.braintumordetector.v2",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "برای انتخاب تصاویر MRI از گالری دستگاه نیاز به دسترسی به تصاویر است.",
+        "NSCameraUsageDescription": "برای ثبت تصویر از برگه یا مانیتور MRI نیاز به دسترسی به دوربین است."
+      }
+    },
+    "android": {
+      "package": "ir.university.braintumordetector.v2",
+      "versionCode": 2,
+      "adaptiveIcon": {
+        "backgroundColor": "#070d19"
+      },
+      "permissions": [
+        "READ_MEDIA_IMAGES",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "onnxruntime-react-native"
+    ]
+  }
+}

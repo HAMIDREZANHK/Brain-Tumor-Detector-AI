@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>سامانه هوشمند تشخیص تومور مغزی — نسخه ۲</title>
+    <style>
+      * { box-sizing: border-box; }
+      html, body, #root {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        direction: rtl;
+        font-family: "Vazirmatn", "Segoe UI", "Tahoma", system-ui, -apple-system, sans-serif;
+        background-color: #05040a;
+        color: #f5f3ff;
+        overflow-x: hidden;
+      }
+      ::-webkit-scrollbar { width: 8px; height: 8px; }
+      ::-webkit-scrollbar-track { background: #0c0916; }
+      ::-webkit-scrollbar-thumb { background: #581c87; border-radius: 4px; }
+      ::-webkit-scrollbar-thumb:hover { background: #a855f7; }
+      input[type="range"] {
+        accent-color: #a855f7;
+        cursor: pointer;
+        height: 6px;
+      }
+      .pro-shell {
+        background-image:
+          radial-gradient(ellipse 65% 40% at 50% -10%, rgba(147, 51, 234, 0.22), transparent 70%),
+          radial-gradient(ellipse 40% 30% at 95% 95%, rgba(168, 85, 247, 0.10), transparent 65%);
+      }
+      .neon-glow {
+        box-shadow: 0 0 24px rgba(147, 51, 234, 0.18), 0 8px 24px rgba(0, 0, 0, 0.45);
+      }
+      .btn-hover {
+        transition: transform 0.14s ease, filter 0.14s ease, box-shadow 0.14s ease;
+        cursor: pointer;
+      }
+      .btn-hover:hover {
+        filter: brightness(1.12);
+        box-shadow: 0 0 16px rgba(168, 85, 247, 0.35);
+      }
+      .btn-hover:active {
+        transform: scale(0.985);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
